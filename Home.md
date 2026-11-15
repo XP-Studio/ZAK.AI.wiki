@@ -1,0 +1,25 @@
+Welcome to the ZAK.AI wiki!
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ZAK.AI Wiki</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/dark.css">
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    window.$docsify = {
+      name: 'ZAK.AI Docs',
+      repo: 'xp-studio/ZAK.AI',
+      loadSidebar: true
+    }
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+</body>
+</html>
+* [Home](/)
+* [Getting Started](getting-started.md)
+* [Features & Commands](features.md)
+* [FAQ](faq.md)
