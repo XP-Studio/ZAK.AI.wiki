@@ -1,0 +1,1 @@
+wecojme to zak ai wiki
